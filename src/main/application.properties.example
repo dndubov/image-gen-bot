@@ -1,0 +1,17 @@
+# Telegram
+telegram.bot.username=YOUR_BOT_USERNAME
+telegram.bot.token=YOUR_TELEGRAM_BOT_TOKEN
+
+# Hugging Face
+huggingface.api.token=YOUR_HUGGINGFACE_API_TOKEN
+
+# PostgreSQL
+spring.datasource.url=jdbc:postgresql://localhost:5432/imagebot
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
