@@ -38,3 +38,6 @@ application.properties
 
 ### Maven build output ###
 target/
+
+### Nested miniapp deps ###
+miniapp/node_modules/
